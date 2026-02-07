@@ -1,0 +1,1 @@
+kind create cluster --name distributed-retail-platform --config kind-config.yaml
